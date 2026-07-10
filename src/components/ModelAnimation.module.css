@@ -1,0 +1,64 @@
+.container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end; /* Stick to bottom */
+  padding: 40px 40px 0 40px;
+  /* overflow: visible by default */
+}
+
+.imageWrapper {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  margin-bottom: 0; /* Align to bottom edge */
+}
+
+.modelImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  box-shadow: none;
+  position: relative;
+  z-index: 2;
+}
+
+.lettersContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.letter {
+  position: absolute;
+  bottom: 50%; /* Start from middle/image area */
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(53, 174, 253, 0.8);
+  opacity: 0;
+  animation: flyUp 7s linear infinite;
+  z-index: 100; /* Ensure on top of everything */
+}
+
+@keyframes flyUp {
+  0% {
+    transform: translateY(0) scale(0.5) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-500vh) scale(1.5) rotate(360deg); /* Fly way up to top of page */
+    opacity: 0;
+  }
+}

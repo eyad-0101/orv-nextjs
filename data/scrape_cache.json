@@ -1,0 +1,2826 @@
+{
+  "characters": {
+    "Demons": [
+      {
+        "name": "Agares",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Agares",
+        "category": "Demons",
+        "slug": "Agares"
+      },
+      {
+        "name": "Amdusias",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Amdusias",
+        "category": "Demons",
+        "slug": "Amdusias"
+      },
+      {
+        "name": "Andras",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Andras",
+        "category": "Demons",
+        "slug": "Andras"
+      },
+      {
+        "name": "Andrealphus",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Andrealphus",
+        "category": "Demons",
+        "slug": "Andrealphus"
+      },
+      {
+        "name": "Andromalius",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Andromalius",
+        "category": "Demons",
+        "slug": "Andromalius"
+      },
+      {
+        "name": "Asmodeus",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Asmodeus",
+        "category": "Demons",
+        "slug": "Asmodeus"
+      },
+      {
+        "name": "Baron Chechefen",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Baron_Chechefen",
+        "category": "Demons",
+        "slug": "Baron_Chechefen"
+      },
+      {
+        "name": "Baron Melen",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Baron_Melen",
+        "category": "Demons",
+        "slug": "Baron_Melen"
+      },
+      {
+        "name": "Dark Keeper",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dark_Keeper",
+        "category": "Demons",
+        "slug": "Dark_Keeper"
+      },
+      {
+        "name": "Dark Tracker",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dark_Tracker",
+        "category": "Demons",
+        "slug": "Dark_Tracker"
+      },
+      {
+        "name": "Demon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Demon",
+        "category": "Demons",
+        "slug": "Demon"
+      },
+      {
+        "name": "Demon King",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Demon_King",
+        "category": "Demons",
+        "slug": "Demon_King"
+      },
+      {
+        "name": "Duke Bercan",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Duke_Bercan",
+        "category": "Demons",
+        "slug": "Duke_Bercan"
+      },
+      {
+        "name": "Duke Gilobat",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Duke_Gilobat",
+        "category": "Demons",
+        "slug": "Duke_Gilobat"
+      },
+      {
+        "name": "Duke Melledon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Duke_Melledon",
+        "category": "Demons",
+        "slug": "Duke_Melledon"
+      },
+      {
+        "name": "Duke Syswitz",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Duke_Syswitz",
+        "category": "Demons",
+        "slug": "Duke_Syswitz"
+      },
+      {
+        "name": "Earl Silocke",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Earl_Silocke",
+        "category": "Demons",
+        "slug": "Earl_Silocke"
+      },
+      {
+        "name": "Flauros",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Flauros",
+        "category": "Demons",
+        "slug": "Flauros"
+      },
+      {
+        "name": "Han Dareum",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Dareum",
+        "category": "Demons",
+        "slug": "Han_Dareum"
+      },
+      {
+        "name": "Han Myungoh",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Myungoh",
+        "category": "Demons",
+        "slug": "Han_Myungoh"
+      },
+      {
+        "name": "Kim Dokja",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Dokja",
+        "category": "Demons",
+        "slug": "Kim_Dokja"
+      },
+      {
+        "name": "Marquis Cuarteto",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Marquis_Cuarteto",
+        "category": "Demons",
+        "slug": "Marquis_Cuarteto"
+      },
+      {
+        "name": "Marquis Ombros",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Marquis_Ombros",
+        "category": "Demons",
+        "slug": "Marquis_Ombros"
+      },
+      {
+        "name": "Marquis Osteon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Marquis_Osteon",
+        "category": "Demons",
+        "slug": "Marquis_Osteon"
+      },
+      {
+        "name": "Murmur",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Murmur",
+        "category": "Demons",
+        "slug": "Murmur"
+      },
+      {
+        "name": "Noslocke",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Noslocke",
+        "category": "Demons",
+        "slug": "Noslocke"
+      },
+      {
+        "name": "Reinheit von Djerba",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Reinheit_von_Djerba",
+        "category": "Demons",
+        "slug": "Reinheit_von_Djerba"
+      },
+      {
+        "name": "Tentacio",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Tentacio",
+        "category": "Demons",
+        "slug": "Tentacio"
+      },
+      {
+        "name": "Viller",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Viller",
+        "category": "Demons",
+        "slug": "Viller"
+      },
+      {
+        "name": "User:Wovenstarlight/Sandbox",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/User:Wovenstarlight/Sandbox",
+        "category": "Demons",
+        "slug": "User:Wovenstarlight/Sandbox"
+      }
+    ],
+    "Dokkaebis": [
+      {
+        "name": "Baram",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Baram",
+        "category": "Dokkaebis",
+        "slug": "Baram"
+      },
+      {
+        "name": "Bihyung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bihyung",
+        "category": "Dokkaebis",
+        "slug": "Bihyung"
+      },
+      {
+        "name": "Biryu",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Biryu",
+        "category": "Dokkaebis",
+        "slug": "Biryu"
+      },
+      {
+        "name": "Biyoo",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Biyoo",
+        "category": "Dokkaebis",
+        "slug": "Biyoo"
+      },
+      {
+        "name": "Dokgak",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dokgak",
+        "category": "Dokkaebis",
+        "slug": "Dokgak"
+      },
+      {
+        "name": "Dokkaebi",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dokkaebi",
+        "category": "Dokkaebis",
+        "slug": "Dokkaebi"
+      },
+      {
+        "name": "Dokkaebi King",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dokkaebi_King",
+        "category": "Dokkaebis",
+        "slug": "Dokkaebi_King"
+      },
+      {
+        "name": "Ganul",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ganul",
+        "category": "Dokkaebis",
+        "slug": "Ganul"
+      },
+      {
+        "name": "Garang",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Garang",
+        "category": "Dokkaebis",
+        "slug": "Garang"
+      },
+      {
+        "name": "Gildal",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Gildal",
+        "category": "Dokkaebis",
+        "slug": "Gildal"
+      },
+      {
+        "name": "Haesol",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Haesol",
+        "category": "Dokkaebis",
+        "slug": "Haesol"
+      },
+      {
+        "name": "Halong",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Halong",
+        "category": "Dokkaebis",
+        "slug": "Halong"
+      },
+      {
+        "name": "Haram",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Haram",
+        "category": "Dokkaebis",
+        "slug": "Haram"
+      },
+      {
+        "name": "Heoche",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Heoche",
+        "category": "Dokkaebis",
+        "slug": "Heoche"
+      },
+      {
+        "name": "Heoju",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Heoju",
+        "category": "Dokkaebis",
+        "slug": "Heoju"
+      },
+      {
+        "name": "Horong",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Horong",
+        "category": "Dokkaebis",
+        "slug": "Horong"
+      },
+      {
+        "name": "Noksu",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Noksu",
+        "category": "Dokkaebis",
+        "slug": "Noksu"
+      },
+      {
+        "name": "Paul",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Paul",
+        "category": "Dokkaebis",
+        "slug": "Paul"
+      },
+      {
+        "name": "Shin Yoosung (41st round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Shin_Yoosung_(41st_round)",
+        "category": "Dokkaebis",
+        "slug": "Shin_Yoosung_(41st_round)"
+      },
+      {
+        "name": "Youngki",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Youngki",
+        "category": "Dokkaebis",
+        "slug": "Youngki"
+      }
+    ],
+    "Constellations": [
+      {
+        "name": "Abaddon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Abaddon",
+        "category": "Constellations",
+        "slug": "Abaddon"
+      },
+      {
+        "name": "Abe no Seimei",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Abe_no_Seimei",
+        "category": "Constellations",
+        "slug": "Abe_no_Seimei"
+      },
+      {
+        "name": "Abyssal Black Flame Dragon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Abyssal_Black_Flame_Dragon",
+        "category": "Constellations",
+        "slug": "Abyssal_Black_Flame_Dragon"
+      },
+      {
+        "name": "Achilles",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Achilles",
+        "category": "Constellations",
+        "slug": "Achilles"
+      },
+      {
+        "name": "An Junggeun",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/An_Junggeun",
+        "category": "Constellations",
+        "slug": "An_Junggeun"
+      },
+      {
+        "name": "Aphrodite",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Aphrodite",
+        "category": "Constellations",
+        "slug": "Aphrodite"
+      },
+      {
+        "name": "Ariadne",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ariadne",
+        "category": "Constellations",
+        "slug": "Ariadne"
+      },
+      {
+        "name": "Athena",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Athena",
+        "category": "Constellations",
+        "slug": "Athena"
+      },
+      {
+        "name": "Bimawen",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bimawen",
+        "category": "Constellations",
+        "slug": "Bimawen"
+      },
+      {
+        "name": "Brash Swamp Predator",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Brash_Swamp_Predator",
+        "category": "Constellations",
+        "slug": "Brash_Swamp_Predator"
+      },
+      {
+        "name": "Camael",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Camael",
+        "category": "Constellations",
+        "slug": "Camael"
+      },
+      {
+        "name": "Cheok Jungyeong",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Cheok_Jungyeong",
+        "category": "Constellations",
+        "slug": "Cheok_Jungyeong"
+      },
+      {
+        "name": "Cleopatra",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Cleopatra",
+        "category": "Constellations",
+        "slug": "Cleopatra"
+      },
+      {
+        "name": "Constellation",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Constellation",
+        "category": "Constellations",
+        "slug": "Constellation"
+      },
+      {
+        "name": "Defense Master",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Defense_Master",
+        "category": "Constellations",
+        "slug": "Defense_Master"
+      },
+      {
+        "name": "Dionysus",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dionysus",
+        "category": "Constellations",
+        "slug": "Dionysus"
+      },
+      {
+        "name": "Dog Who Threw Himself into the Flames",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dog_Who_Threw_Himself_into_the_Flames",
+        "category": "Constellations",
+        "slug": "Dog_Who_Threw_Himself_into_the_Flames"
+      },
+      {
+        "name": "Douzhanshengfo",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Douzhanshengfo",
+        "category": "Constellations",
+        "slug": "Douzhanshengfo"
+      },
+      {
+        "name": "Founder of Hangul",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Founder_of_Hangul",
+        "category": "Constellations",
+        "slug": "Founder_of_Hangul"
+      },
+      {
+        "name": "Gabriel",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Gabriel",
+        "category": "Constellations",
+        "slug": "Gabriel"
+      },
+      {
+        "name": "Great King Heoncheon Hongdo Gyungmun Wimu",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Great_King_Heoncheon_Hongdo_Gyungmun_Wimu",
+        "category": "Constellations",
+        "slug": "Great_King_Heoncheon_Hongdo_Gyungmun_Wimu"
+      },
+      {
+        "name": "Great Sage, Heaven's Equal",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Great_Sage,_Heaven%27s_Equal",
+        "category": "Constellations",
+        "slug": "Great_Sage,_Heaven%27s_Equal"
+      },
+      {
+        "name": "Gung Ye",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Gung_Ye",
+        "category": "Constellations",
+        "slug": "Gung_Ye"
+      },
+      {
+        "name": "Gwanghaegun of Joseon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Gwanghaegun_of_Joseon",
+        "category": "Constellations",
+        "slug": "Gwanghaegun_of_Joseon"
+      },
+      {
+        "name": "Hades",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hades",
+        "category": "Constellations",
+        "slug": "Hades"
+      },
+      {
+        "name": "Han Sooyoung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Sooyoung",
+        "category": "Constellations",
+        "slug": "Han_Sooyoung"
+      },
+      {
+        "name": "Han Sooyoung (1863rd Round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Sooyoung_(1863rd_Round)",
+        "category": "Constellations",
+        "slug": "Han_Sooyoung_(1863rd_Round)"
+      },
+      {
+        "name": "Heavenly Wind God",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Heavenly_Wind_God",
+        "category": "Constellations",
+        "slug": "Heavenly_Wind_God"
+      },
+      {
+        "name": "Heo Jun",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Heo_Jun",
+        "category": "Constellations",
+        "slug": "Heo_Jun"
+      },
+      {
+        "name": "Hermes",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hermes",
+        "category": "Constellations",
+        "slug": "Hermes"
+      },
+      {
+        "name": "Hwarang Knows No Retreat",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hwarang_Knows_No_Retreat",
+        "category": "Constellations",
+        "slug": "Hwarang_Knows_No_Retreat"
+      },
+      {
+        "name": "Indra",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Indra",
+        "category": "Constellations",
+        "slug": "Indra"
+      },
+      {
+        "name": "Jeon Woochi",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Jeon_Woochi",
+        "category": "Constellations",
+        "slug": "Jeon_Woochi"
+      },
+      {
+        "name": "Jophiel",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Jophiel",
+        "category": "Constellations",
+        "slug": "Jophiel"
+      },
+      {
+        "name": "Kim Dokja",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Dokja",
+        "category": "Constellations",
+        "slug": "Kim_Dokja"
+      },
+      {
+        "name": "Kim Yushin",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Yushin",
+        "category": "Constellations",
+        "slug": "Kim_Yushin"
+      },
+      {
+        "name": "King Oedipus",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/King_Oedipus",
+        "category": "Constellations",
+        "slug": "King_Oedipus"
+      },
+      {
+        "name": "Korean Constellations",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Korean_Constellations",
+        "category": "Constellations",
+        "slug": "Korean_Constellations"
+      },
+      {
+        "name": "Korean Empire Invader",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Korean_Empire_Invader",
+        "category": "Constellations",
+        "slug": "Korean_Empire_Invader"
+      },
+      {
+        "name": "Lame Trickster",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lame_Trickster",
+        "category": "Constellations",
+        "slug": "Lame_Trickster"
+      },
+      {
+        "name": "Loki",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Loki",
+        "category": "Constellations",
+        "slug": "Loki"
+      },
+      {
+        "name": "Lord of the Beautiful Beard, Marquis Zhuangmou",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lord_of_the_Beautiful_Beard,_Marquis_Zhuangmou",
+        "category": "Constellations",
+        "slug": "Lord_of_the_Beautiful_Beard,_Marquis_Zhuangmou"
+      },
+      {
+        "name": "Manu",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Manu",
+        "category": "Constellations",
+        "slug": "Manu"
+      },
+      {
+        "name": "Mass Production Maker",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mass_Production_Maker",
+        "category": "Constellations",
+        "slug": "Mass_Production_Maker"
+      },
+      {
+        "name": "Master of Abydos",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Master_of_Abydos",
+        "category": "Constellations",
+        "slug": "Master_of_Abydos"
+      },
+      {
+        "name": "Master of Steel",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Master_of_Steel",
+        "category": "Constellations",
+        "slug": "Master_of_Steel"
+      },
+      {
+        "name": "Meihouwang",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Meihouwang",
+        "category": "Constellations",
+        "slug": "Meihouwang"
+      },
+      {
+        "name": "Metatron",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Metatron",
+        "category": "Constellations",
+        "slug": "Metatron"
+      },
+      {
+        "name": "Michael",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Michael",
+        "category": "Constellations",
+        "slug": "Michael"
+      },
+      {
+        "name": "Minor Constellations",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Minor_Constellations",
+        "category": "Constellations",
+        "slug": "Minor_Constellations"
+      },
+      {
+        "name": "Mithra",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mithra",
+        "category": "Constellations",
+        "slug": "Mithra"
+      },
+      {
+        "name": "Monarch of the Small Fries",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Monarch_of_the_Small_Fries",
+        "category": "Constellations",
+        "slug": "Monarch_of_the_Small_Fries"
+      },
+      {
+        "name": "Nail-Eating Rat",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Nail-Eating_Rat",
+        "category": "Constellations",
+        "slug": "Nail-Eating_Rat"
+      },
+      {
+        "name": "Nation’s Independence Activist",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Nation%E2%80%99s_Independence_Activist",
+        "category": "Constellations",
+        "slug": "Nation%E2%80%99s_Independence_Activist"
+      },
+      {
+        "name": "Nouveau Richer Snake Boss",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Nouveau_Richer_Snake_Boss",
+        "category": "Constellations",
+        "slug": "Nouveau_Richer_Snake_Boss"
+      },
+      {
+        "name": "Oldest Dream",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Oldest_Dream",
+        "category": "Constellations",
+        "slug": "Oldest_Dream"
+      },
+      {
+        "name": "One who Overcomes the Late Trials",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/One_who_Overcomes_the_Late_Trials",
+        "category": "Constellations",
+        "slug": "One_who_Overcomes_the_Late_Trials"
+      },
+      {
+        "name": "Persephone",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Persephone",
+        "category": "Constellations",
+        "slug": "Persephone"
+      },
+      {
+        "name": "Phobos",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Phobos",
+        "category": "Constellations",
+        "slug": "Phobos"
+      },
+      {
+        "name": "Poseidon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Poseidon",
+        "category": "Constellations",
+        "slug": "Poseidon"
+      },
+      {
+        "name": "Queen Jinseong",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Queen_Jinseong",
+        "category": "Constellations",
+        "slug": "Queen_Jinseong"
+      },
+      {
+        "name": "Ra",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ra",
+        "category": "Constellations",
+        "slug": "Ra"
+      },
+      {
+        "name": "Raguel",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Raguel",
+        "category": "Constellations",
+        "slug": "Raguel"
+      },
+      {
+        "name": "Raphael",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Raphael",
+        "category": "Constellations",
+        "slug": "Raphael"
+      },
+      {
+        "name": "Sakyamuni",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sakyamuni",
+        "category": "Constellations",
+        "slug": "Sakyamuni"
+      },
+      {
+        "name": "Secretive Plotter",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Secretive_Plotter",
+        "category": "Constellations",
+        "slug": "Secretive_Plotter"
+      },
+      {
+        "name": "Seo Ae Il Pil",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Seo_Ae_Il_Pil",
+        "category": "Constellations",
+        "slug": "Seo_Ae_Il_Pil"
+      },
+      {
+        "name": "Serket",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Serket",
+        "category": "Constellations",
+        "slug": "Serket"
+      },
+      {
+        "name": "Shadow Behind the Curtain",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Shadow_Behind_the_Curtain",
+        "category": "Constellations",
+        "slug": "Shadow_Behind_the_Curtain"
+      },
+      {
+        "name": "Shaman King",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Shaman_King",
+        "category": "Constellations",
+        "slug": "Shaman_King"
+      },
+      {
+        "name": "Snake Cutter",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Snake_Cutter",
+        "category": "Constellations",
+        "slug": "Snake_Cutter"
+      },
+      {
+        "name": "Surya",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Surya",
+        "category": "Constellations",
+        "slug": "Surya"
+      },
+      {
+        "name": "Theseus",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Theseus",
+        "category": "Constellations",
+        "slug": "Theseus"
+      },
+      {
+        "name": "Thor",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Thor",
+        "category": "Constellations",
+        "slug": "Thor"
+      },
+      {
+        "name": "Toad of Ogongwon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Toad_of_Ogongwon",
+        "category": "Constellations",
+        "slug": "Toad_of_Ogongwon"
+      },
+      {
+        "name": "Ungnyeo",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ungnyeo",
+        "category": "Constellations",
+        "slug": "Ungnyeo"
+      },
+      {
+        "name": "Uriel",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Uriel",
+        "category": "Constellations",
+        "slug": "Uriel"
+      },
+      {
+        "name": "Vakarine",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Vakarine",
+        "category": "Constellations",
+        "slug": "Vakarine"
+      },
+      {
+        "name": "User:Wovenstarlight/Sandbox",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/User:Wovenstarlight/Sandbox",
+        "category": "Constellations",
+        "slug": "User:Wovenstarlight/Sandbox"
+      },
+      {
+        "name": "Yamata no Orochi",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yamata_no_Orochi",
+        "category": "Constellations",
+        "slug": "Yamata_no_Orochi"
+      },
+      {
+        "name": "Yi Sunsin",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yi_Sunsin",
+        "category": "Constellations",
+        "slug": "Yi_Sunsin"
+      },
+      {
+        "name": "Yujeong Samyeongdang",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yujeong_Samyeongdang",
+        "category": "Constellations",
+        "slug": "Yujeong_Samyeongdang"
+      },
+      {
+        "name": "Zeus",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Zeus",
+        "category": "Constellations",
+        "slug": "Zeus"
+      },
+      {
+        "name": "Zhuge Liang",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Zhuge_Liang",
+        "category": "Constellations",
+        "slug": "Zhuge_Liang"
+      }
+    ],
+    "Outer Gods": [
+      {
+        "name": "Outer God",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Outer_God",
+        "category": "Outer Gods",
+        "slug": "Outer_God"
+      },
+      {
+        "name": "Eater of Dreams",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Eater_of_Dreams",
+        "category": "Outer Gods",
+        "slug": "Eater_of_Dreams"
+      },
+      {
+        "name": "Fear of Sarnath",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Fear_of_Sarnath",
+        "category": "Outer Gods",
+        "slug": "Fear_of_Sarnath"
+      },
+      {
+        "name": "Horror from the Hills",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Horror_from_the_Hills",
+        "category": "Outer Gods",
+        "slug": "Horror_from_the_Hills"
+      },
+      {
+        "name": "Kim Namwoon (999th round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Namwoon_(999th_round)",
+        "category": "Outer Gods",
+        "slug": "Kim_Namwoon_(999th_round)"
+      },
+      {
+        "name": "Lee Hyunsung (999th round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Hyunsung_(999th_round)",
+        "category": "Outer Gods",
+        "slug": "Lee_Hyunsung_(999th_round)"
+      },
+      {
+        "name": "Lee Jihye (999th round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Jihye_(999th_round)",
+        "category": "Outer Gods",
+        "slug": "Lee_Jihye_(999th_round)"
+      },
+      {
+        "name": "Master of R’lyeh",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Master_of_R%E2%80%99lyeh",
+        "category": "Outer Gods",
+        "slug": "Master_of_R%E2%80%99lyeh"
+      },
+      {
+        "name": "Secretive Plotter",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Secretive_Plotter",
+        "category": "Outer Gods",
+        "slug": "Secretive_Plotter"
+      },
+      {
+        "name": "The Indescribable Distance",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/The_Indescribable_Distance",
+        "category": "Outer Gods",
+        "slug": "The_Indescribable_Distance"
+      },
+      {
+        "name": "Uriel (999th round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Uriel_(999th_round)",
+        "category": "Outer Gods",
+        "slug": "Uriel_(999th_round)"
+      }
+    ],
+    "Incarnations": [
+      {
+        "name": "Aileen Makerfield",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Aileen_Makerfield",
+        "category": "Incarnations",
+        "slug": "Aileen_Makerfield"
+      },
+      {
+        "name": "Anna Croft",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Anna_Croft",
+        "category": "Incarnations",
+        "slug": "Anna_Croft"
+      },
+      {
+        "name": "Asuka Ren",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Asuka_Ren",
+        "category": "Incarnations",
+        "slug": "Asuka_Ren"
+      },
+      {
+        "name": "Bang Cheolsoo",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bang_Cheolsoo",
+        "category": "Incarnations",
+        "slug": "Bang_Cheolsoo"
+      },
+      {
+        "name": "Bang Takho",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bang_Takho",
+        "category": "Incarnations",
+        "slug": "Bang_Takho"
+      },
+      {
+        "name": "Breaking the Sky Sword Master",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Breaking_the_Sky_Sword_Master",
+        "category": "Incarnations",
+        "slug": "Breaking_the_Sky_Sword_Master"
+      },
+      {
+        "name": "Cha Sangkyung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Cha_Sangkyung",
+        "category": "Incarnations",
+        "slug": "Cha_Sangkyung"
+      },
+      {
+        "name": "Cheon Inho",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Cheon_Inho",
+        "category": "Incarnations",
+        "slug": "Cheon_Inho"
+      },
+      {
+        "name": "Cho Jinchul",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Cho_Jinchul",
+        "category": "Incarnations",
+        "slug": "Cho_Jinchul"
+      },
+      {
+        "name": "Cho Youngran",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Cho_Youngran",
+        "category": "Incarnations",
+        "slug": "Cho_Youngran"
+      },
+      {
+        "name": "Fei Hu",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Fei_Hu",
+        "category": "Incarnations",
+        "slug": "Fei_Hu"
+      },
+      {
+        "name": "Gong Pildu",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Gong_Pildu",
+        "category": "Incarnations",
+        "slug": "Gong_Pildu"
+      },
+      {
+        "name": "Goro Amano",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Goro_Amano",
+        "category": "Incarnations",
+        "slug": "Goro_Amano"
+      },
+      {
+        "name": "Gu Daesung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Gu_Daesung",
+        "category": "Incarnations",
+        "slug": "Gu_Daesung"
+      },
+      {
+        "name": "Han Dareum",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Dareum",
+        "category": "Incarnations",
+        "slug": "Han_Dareum"
+      },
+      {
+        "name": "Han Donghoon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Donghoon",
+        "category": "Incarnations",
+        "slug": "Han_Donghoon"
+      },
+      {
+        "name": "Han Minsung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Minsung",
+        "category": "Incarnations",
+        "slug": "Han_Minsung"
+      },
+      {
+        "name": "Han Myungoh",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Myungoh",
+        "category": "Incarnations",
+        "slug": "Han_Myungoh"
+      },
+      {
+        "name": "Han Sooyoung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Han_Sooyoung",
+        "category": "Incarnations",
+        "slug": "Han_Sooyoung"
+      },
+      {
+        "name": "Hwang Mingyu",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hwang_Mingyu",
+        "category": "Incarnations",
+        "slug": "Hwang_Mingyu"
+      },
+      {
+        "name": "Incarnation",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Incarnation",
+        "category": "Incarnations",
+        "slug": "Incarnation"
+      },
+      {
+        "name": "Template:Incarnation/preload",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Template:Incarnation/preload",
+        "category": "Incarnations",
+        "slug": "Template:Incarnation/preload"
+      },
+      {
+        "name": "Iris Vladimirovna Rebezova",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Iris_Vladimirovna_Rebezova",
+        "category": "Incarnations",
+        "slug": "Iris_Vladimirovna_Rebezova"
+      },
+      {
+        "name": "Izumi Hiroki",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Izumi_Hiroki",
+        "category": "Incarnations",
+        "slug": "Izumi_Hiroki"
+      },
+      {
+        "name": "Jang Hayoung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Jang_Hayoung",
+        "category": "Incarnations",
+        "slug": "Jang_Hayoung"
+      },
+      {
+        "name": "Jeon Ildo",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Jeon_Ildo",
+        "category": "Incarnations",
+        "slug": "Jeon_Ildo"
+      },
+      {
+        "name": "Jung Heewon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Jung_Heewon",
+        "category": "Incarnations",
+        "slug": "Jung_Heewon"
+      },
+      {
+        "name": "Jung Minseob",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Jung_Minseob",
+        "category": "Incarnations",
+        "slug": "Jung_Minseob"
+      },
+      {
+        "name": "Jung Youngho",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Jung_Youngho",
+        "category": "Incarnations",
+        "slug": "Jung_Youngho"
+      },
+      {
+        "name": "Kang Ilhun",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kang_Ilhun",
+        "category": "Incarnations",
+        "slug": "Kang_Ilhun"
+      },
+      {
+        "name": "Kenichi Maruyama",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kenichi_Maruyama",
+        "category": "Incarnations",
+        "slug": "Kenichi_Maruyama"
+      },
+      {
+        "name": "Kim Dokja",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Dokja",
+        "category": "Incarnations",
+        "slug": "Kim_Dokja"
+      },
+      {
+        "name": "Kim Hyuntae",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Hyuntae",
+        "category": "Incarnations",
+        "slug": "Kim_Hyuntae"
+      },
+      {
+        "name": "Kim Jincheol",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Jincheol",
+        "category": "Incarnations",
+        "slug": "Kim_Jincheol"
+      },
+      {
+        "name": "Kim Namwoon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Namwoon",
+        "category": "Incarnations",
+        "slug": "Kim_Namwoon"
+      },
+      {
+        "name": "Kim Yongpal",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Yongpal",
+        "category": "Incarnations",
+        "slug": "Kim_Yongpal"
+      },
+      {
+        "name": "Kizuki Hiroshi",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kizuki_Hiroshi",
+        "category": "Incarnations",
+        "slug": "Kizuki_Hiroshi"
+      },
+      {
+        "name": "Kyrgios Rodgraim",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kyrgios_Rodgraim",
+        "category": "Incarnations",
+        "slug": "Kyrgios_Rodgraim"
+      },
+      {
+        "name": "Lee Boksoon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Boksoon",
+        "category": "Incarnations",
+        "slug": "Lee_Boksoon"
+      },
+      {
+        "name": "Lee Dongpa",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Dongpa",
+        "category": "Incarnations",
+        "slug": "Lee_Dongpa"
+      },
+      {
+        "name": "Lee Gilyoung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Gilyoung",
+        "category": "Incarnations",
+        "slug": "Lee_Gilyoung"
+      },
+      {
+        "name": "Lee Hakhyun",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Hakhyun",
+        "category": "Incarnations",
+        "slug": "Lee_Hakhyun"
+      },
+      {
+        "name": "Lee Hyunsung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Hyunsung",
+        "category": "Incarnations",
+        "slug": "Lee_Hyunsung"
+      },
+      {
+        "name": "Lee Jihye",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Jihye",
+        "category": "Incarnations",
+        "slug": "Lee_Jihye"
+      },
+      {
+        "name": "Lee Seolhwa",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Seolhwa",
+        "category": "Incarnations",
+        "slug": "Lee_Seolhwa"
+      },
+      {
+        "name": "Lee Sookyung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Sookyung",
+        "category": "Incarnations",
+        "slug": "Lee_Sookyung"
+      },
+      {
+        "name": "Lee Sungkook",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Sungkook",
+        "category": "Incarnations",
+        "slug": "Lee_Sungkook"
+      },
+      {
+        "name": "Mark Javier",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mark_Javier",
+        "category": "Incarnations",
+        "slug": "Mark_Javier"
+      },
+      {
+        "name": "Min Jiwon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Min_Jiwon",
+        "category": "Incarnations",
+        "slug": "Min_Jiwon"
+      },
+      {
+        "name": "Minor Incarnations",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Minor_Incarnations",
+        "category": "Incarnations",
+        "slug": "Minor_Incarnations"
+      },
+      {
+        "name": "Myung Ilsang",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Myung_Ilsang",
+        "category": "Incarnations",
+        "slug": "Myung_Ilsang"
+      },
+      {
+        "name": "Namgung Minyoung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Namgung_Minyoung",
+        "category": "Incarnations",
+        "slug": "Namgung_Minyoung"
+      },
+      {
+        "name": "Nirvana Moebius",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Nirvana_Moebius",
+        "category": "Incarnations",
+        "slug": "Nirvana_Moebius"
+      },
+      {
+        "name": "Ranveer Khan",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ranveer_Khan",
+        "category": "Incarnations",
+        "slug": "Ranveer_Khan"
+      },
+      {
+        "name": "Ricardo von Kaizenix",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ricardo_von_Kaizenix",
+        "category": "Incarnations",
+        "slug": "Ricardo_von_Kaizenix"
+      },
+      {
+        "name": "Selena Kim",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Selena_Kim",
+        "category": "Incarnations",
+        "slug": "Selena_Kim"
+      },
+      {
+        "name": "Seol Ingu",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Seol_Ingu",
+        "category": "Incarnations",
+        "slug": "Seol_Ingu"
+      },
+      {
+        "name": "Shin Yoosung",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Shin_Yoosung",
+        "category": "Incarnations",
+        "slug": "Shin_Yoosung"
+      },
+      {
+        "name": "Shin Yoosung (41st round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Shin_Yoosung_(41st_round)",
+        "category": "Incarnations",
+        "slug": "Shin_Yoosung_(41st_round)"
+      },
+      {
+        "name": "Shoji Michio",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Shoji_Michio",
+        "category": "Incarnations",
+        "slug": "Shoji_Michio"
+      },
+      {
+        "name": "Song Minwoo",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Song_Minwoo",
+        "category": "Incarnations",
+        "slug": "Song_Minwoo"
+      },
+      {
+        "name": "Suzuki Tatsuya",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Suzuki_Tatsuya",
+        "category": "Incarnations",
+        "slug": "Suzuki_Tatsuya"
+      },
+      {
+        "name": "Wang Weirong",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Wang_Weirong",
+        "category": "Incarnations",
+        "slug": "Wang_Weirong"
+      },
+      {
+        "name": "User:Wovenstarlight/Sandbox",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/User:Wovenstarlight/Sandbox",
+        "category": "Incarnations",
+        "slug": "User:Wovenstarlight/Sandbox"
+      },
+      {
+        "name": "Yamamoto Hajime",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yamamoto_Hajime",
+        "category": "Incarnations",
+        "slug": "Yamamoto_Hajime"
+      },
+      {
+        "name": "Yoo Hoseong",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yoo_Hoseong",
+        "category": "Incarnations",
+        "slug": "Yoo_Hoseong"
+      },
+      {
+        "name": "Yoo Joonghyuk",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yoo_Joonghyuk",
+        "category": "Incarnations",
+        "slug": "Yoo_Joonghyuk"
+      },
+      {
+        "name": "Yoo Joonghyuk (41st round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yoo_Joonghyuk_(41st_round)",
+        "category": "Incarnations",
+        "slug": "Yoo_Joonghyuk_(41st_round)"
+      },
+      {
+        "name": "Yoo Mia",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yoo_Mia",
+        "category": "Incarnations",
+        "slug": "Yoo_Mia"
+      },
+      {
+        "name": "Yoo Sangah",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yoo_Sangah",
+        "category": "Incarnations",
+        "slug": "Yoo_Sangah"
+      },
+      {
+        "name": "Yoon Sangho",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yoon_Sangho",
+        "category": "Incarnations",
+        "slug": "Yoon_Sangho"
+      },
+      {
+        "name": "Yoon Woochul",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yoon_Woochul",
+        "category": "Incarnations",
+        "slug": "Yoon_Woochul"
+      },
+      {
+        "name": "Yuri di Aristel",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yuri_di_Aristel",
+        "category": "Incarnations",
+        "slug": "Yuri_di_Aristel"
+      },
+      {
+        "name": "Zhuge Lingling",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Zhuge_Lingling",
+        "category": "Incarnations",
+        "slug": "Zhuge_Lingling"
+      }
+    ]
+  },
+  "world": {
+    "Locations": [
+      {
+        "name": "3434 Train to Bulgwang",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/3434_Train_to_Bulgwang",
+        "category": "Locations",
+        "slug": "3434_Train_to_Bulgwang"
+      },
+      {
+        "name": "73rd Demon Realm",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/73rd_Demon_Realm",
+        "category": "Locations",
+        "slug": "73rd_Demon_Realm"
+      },
+      {
+        "name": "Anguk Station",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Anguk_Station",
+        "category": "Locations",
+        "slug": "Anguk_Station"
+      },
+      {
+        "name": "Chronos",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Chronos",
+        "category": "Locations",
+        "slug": "Chronos"
+      },
+      {
+        "name": "Chungmuro Station",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Chungmuro_Station",
+        "category": "Locations",
+        "slug": "Chungmuro_Station"
+      },
+      {
+        "name": "Context of the Constellations",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Context_of_the_Constellations",
+        "category": "Locations",
+        "slug": "Context_of_the_Constellations"
+      },
+      {
+        "name": "Daehan Cinema",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Daehan_Cinema",
+        "category": "Locations",
+        "slug": "Daehan_Cinema"
+      },
+      {
+        "name": "Dark Castle",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dark_Castle",
+        "category": "Locations",
+        "slug": "Dark_Castle"
+      },
+      {
+        "name": "Dongdaemun Station",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dongdaemun_Station",
+        "category": "Locations",
+        "slug": "Dongdaemun_Station"
+      },
+      {
+        "name": "Dongho Bridge",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dongho_Bridge",
+        "category": "Locations",
+        "slug": "Dongho_Bridge"
+      },
+      {
+        "name": "Dongmyo Station",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dongmyo_Station",
+        "category": "Locations",
+        "slug": "Dongmyo_Station"
+      },
+      {
+        "name": "Etika Clock Store",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Etika_Clock_Store",
+        "category": "Locations",
+        "slug": "Etika_Clock_Store"
+      },
+      {
+        "name": "First Murim",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/First_Murim",
+        "category": "Locations",
+        "slug": "First_Murim"
+      },
+      {
+        "name": "Fourth Wall/Library",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Fourth_Wall/Library",
+        "category": "Locations",
+        "slug": "Fourth_Wall/Library"
+      },
+      {
+        "name": "Geumho Station",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Geumho_Station",
+        "category": "Locations",
+        "slug": "Geumho_Station"
+      },
+      {
+        "name": "Kaizenix Archipelago",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kaizenix_Archipelago",
+        "category": "Locations",
+        "slug": "Kaizenix_Archipelago"
+      },
+      {
+        "name": "Kim Dokja – Yoo Joonghyuk Industrial Complex",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Dokja_%E2%80%93_Yoo_Joonghyuk_Industrial_Complex",
+        "category": "Locations",
+        "slug": "Kim_Dokja_%E2%80%93_Yoo_Joonghyuk_Industrial_Complex"
+      },
+      {
+        "name": "Last Wall",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Last_Wall",
+        "category": "Locations",
+        "slug": "Last_Wall"
+      },
+      {
+        "name": "Mino Soft",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mino_Soft",
+        "category": "Locations",
+        "slug": "Mino_Soft"
+      },
+      {
+        "name": "Murim",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Murim",
+        "category": "Locations",
+        "slug": "Murim"
+      },
+      {
+        "name": "N'Gai's Forest",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/N%27Gai%27s_Forest",
+        "category": "Locations",
+        "slug": "N%27Gai%27s_Forest"
+      },
+      {
+        "name": "Oro Castle",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Oro_Castle",
+        "category": "Locations",
+        "slug": "Oro_Castle"
+      },
+      {
+        "name": "Oz",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Oz",
+        "category": "Locations",
+        "slug": "Oz"
+      },
+      {
+        "name": "Peace Land",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Peace_Land",
+        "category": "Locations",
+        "slug": "Peace_Land"
+      },
+      {
+        "name": "Planet Lugratia",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Planet_Lugratia",
+        "category": "Locations",
+        "slug": "Planet_Lugratia"
+      },
+      {
+        "name": "Reincarnation Island",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Reincarnation_Island",
+        "category": "Locations",
+        "slug": "Reincarnation_Island"
+      },
+      {
+        "name": "Seongdong Station",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Seongdong_Station",
+        "category": "Locations",
+        "slug": "Seongdong_Station"
+      },
+      {
+        "name": "Star Stream",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Star_Stream",
+        "category": "Locations",
+        "slug": "Star_Stream"
+      },
+      {
+        "name": "Syswitz Industrial Complex",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Syswitz_Industrial_Complex",
+        "category": "Locations",
+        "slug": "Syswitz_Industrial_Complex"
+      },
+      {
+        "name": "Taepung Girls' High School",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Taepung_Girls%27_High_School",
+        "category": "Locations",
+        "slug": "Taepung_Girls%27_High_School"
+      },
+      {
+        "name": "Tokyo Dome",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Tokyo_Dome",
+        "category": "Locations",
+        "slug": "Tokyo_Dome"
+      },
+      {
+        "name": "Underworld",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Underworld",
+        "category": "Locations",
+        "slug": "Underworld"
+      },
+      {
+        "name": "Yeongdeungpo Station",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yeongdeungpo_Station",
+        "category": "Locations",
+        "slug": "Yeongdeungpo_Station"
+      },
+      {
+        "name": "Yongsan Station",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Yongsan_Station",
+        "category": "Locations",
+        "slug": "Yongsan_Station"
+      }
+    ],
+    "Story": [
+      {
+        "name": "Story",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story",
+        "category": "Story",
+        "slug": "Story"
+      },
+      {
+        "name": "Gigantomachia",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Gigantomachia",
+        "category": "Story",
+        "slug": "Gigantomachia"
+      }
+    ],
+    "Objects": [
+      {
+        "name": "Absolute Throne",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Absolute_Throne",
+        "category": "Objects",
+        "slug": "Absolute_Throne"
+      },
+      {
+        "name": "Affection Reader",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Affection_Reader",
+        "category": "Objects",
+        "slug": "Affection_Reader"
+      },
+      {
+        "name": "Aintern Temple's Purification Water",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Aintern_Temple%27s_Purification_Water",
+        "category": "Objects",
+        "slug": "Aintern_Temple%27s_Purification_Water"
+      },
+      {
+        "name": "Ancient Beast's Fruit",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ancient_Beast%27s_Fruit",
+        "category": "Objects",
+        "slug": "Ancient_Beast%27s_Fruit"
+      },
+      {
+        "name": "Ancient Dragon's Heart",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ancient_Dragon%27s_Heart",
+        "category": "Objects",
+        "slug": "Ancient_Dragon%27s_Heart"
+      },
+      {
+        "name": "Attributes Window",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Attributes_Window",
+        "category": "Objects",
+        "slug": "Attributes_Window"
+      },
+      {
+        "name": "Behind the Scenes Contract",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Behind_the_Scenes_Contract",
+        "category": "Objects",
+        "slug": "Behind_the_Scenes_Contract"
+      },
+      {
+        "name": "Black Heavenly Demon Sword",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Black_Heavenly_Demon_Sword",
+        "category": "Objects",
+        "slug": "Black_Heavenly_Demon_Sword"
+      },
+      {
+        "name": "Blood Demon Spirit Bead",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Blood_Demon_Spirit_Bead",
+        "category": "Objects",
+        "slug": "Blood_Demon_Spirit_Bead"
+      },
+      {
+        "name": "Calm Observation",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Calm_Observation",
+        "category": "Objects",
+        "slug": "Calm_Observation"
+      },
+      {
+        "name": "Coin",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Coin",
+        "category": "Objects",
+        "slug": "Coin"
+      },
+      {
+        "name": "Demon's Proof",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Demon%27s_Proof",
+        "category": "Objects",
+        "slug": "Demon%27s_Proof"
+      },
+      {
+        "name": "Detox Potato",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Detox_Potato",
+        "category": "Objects",
+        "slug": "Detox_Potato"
+      },
+      {
+        "name": "Dokkaebi Bag",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Dokkaebi_Bag",
+        "category": "Objects",
+        "slug": "Dokkaebi_Bag"
+      },
+      {
+        "name": "Eight Beaded Bell",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Eight_Beaded_Bell",
+        "category": "Objects",
+        "slug": "Eight_Beaded_Bell"
+      },
+      {
+        "name": "Ellain Forest Essence",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ellain_Forest_Essence",
+        "category": "Objects",
+        "slug": "Ellain_Forest_Essence"
+      },
+      {
+        "name": "Ellain Forest's Vital Energy",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ellain_Forest%27s_Vital_Energy",
+        "category": "Objects",
+        "slug": "Ellain_Forest%27s_Vital_Energy"
+      },
+      {
+        "name": "Ellain Forest's Vital Force",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ellain_Forest%27s_Vital_Force",
+        "category": "Objects",
+        "slug": "Ellain_Forest%27s_Vital_Force"
+      },
+      {
+        "name": "Ellain Monkey's Lungs",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ellain_Monkey%27s_Lungs",
+        "category": "Objects",
+        "slug": "Ellain_Monkey%27s_Lungs"
+      },
+      {
+        "name": "Enhancement Ampoules",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Enhancement_Ampoules",
+        "category": "Objects",
+        "slug": "Enhancement_Ampoules"
+      },
+      {
+        "name": "Enraged T-Rex DNA Ampoule",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Enraged_T-Rex_DNA_Ampoule",
+        "category": "Objects",
+        "slug": "Enraged_T-Rex_DNA_Ampoule"
+      },
+      {
+        "name": "External Reinforced Suit (Replica)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/External_Reinforced_Suit_(Replica)",
+        "category": "Objects",
+        "slug": "External_Reinforced_Suit_(Replica)"
+      },
+      {
+        "name": "Factory Story Weapon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Factory_Story_Weapon",
+        "category": "Objects",
+        "slug": "Factory_Story_Weapon"
+      },
+      {
+        "name": "Four Tiger Evil Cutting Sword",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Four_Tiger_Evil_Cutting_Sword",
+        "category": "Objects",
+        "slug": "Four_Tiger_Evil_Cutting_Sword"
+      },
+      {
+        "name": "Fugitive's Mask",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Fugitive%27s_Mask",
+        "category": "Objects",
+        "slug": "Fugitive%27s_Mask"
+      },
+      {
+        "name": "Giant Soldier Pluto",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Giant_Soldier_Pluto",
+        "category": "Objects",
+        "slug": "Giant_Soldier_Pluto"
+      },
+      {
+        "name": "Great Return Pill",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Great_Return_Pill",
+        "category": "Objects",
+        "slug": "Great_Return_Pill"
+      },
+      {
+        "name": "Hamelin's Flute",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hamelin%27s_Flute",
+        "category": "Objects",
+        "slug": "Hamelin%27s_Flute"
+      },
+      {
+        "name": "Heavenly Sword of Gathering Clouds",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Heavenly_Sword_of_Gathering_Clouds",
+        "category": "Objects",
+        "slug": "Heavenly_Sword_of_Gathering_Clouds"
+      },
+      {
+        "name": "Heracles",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Heracles",
+        "category": "Objects",
+        "slug": "Heracles"
+      },
+      {
+        "name": "Hercules' Shield (Replica)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hercules%27_Shield_(Replica)",
+        "category": "Objects",
+        "slug": "Hercules%27_Shield_(Replica)"
+      },
+      {
+        "name": "Ichthyosaur's Core",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ichthyosaur%27s_Core",
+        "category": "Objects",
+        "slug": "Ichthyosaur%27s_Core"
+      },
+      {
+        "name": "Infinite Dimension Space Coat",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Infinite_Dimension_Space_Coat",
+        "category": "Objects",
+        "slug": "Infinite_Dimension_Space_Coat"
+      },
+      {
+        "name": "Kim Dokja's Phone",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Dokja%27s_Phone",
+        "category": "Objects",
+        "slug": "Kim_Dokja%27s_Phone"
+      },
+      {
+        "name": "Kim Namwoon's Knife",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Namwoon%27s_Knife",
+        "category": "Objects",
+        "slug": "Kim_Namwoon%27s_Knife"
+      },
+      {
+        "name": "Kind of Useful Boots",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kind_of_Useful_Boots",
+        "category": "Objects",
+        "slug": "Kind_of_Useful_Boots"
+      },
+      {
+        "name": "Lee Gilyoung's Insect Net",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Lee_Gilyoung%27s_Insect_Net",
+        "category": "Objects",
+        "slug": "Lee_Gilyoung%27s_Insect_Net"
+      },
+      {
+        "name": "Magic Power Bullet Shield",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Magic_Power_Bullet_Shield",
+        "category": "Objects",
+        "slug": "Magic_Power_Bullet_Shield"
+      },
+      {
+        "name": "Magic Power Recovery Bracelet",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Magic_Power_Recovery_Bracelet",
+        "category": "Objects",
+        "slug": "Magic_Power_Recovery_Bracelet"
+      },
+      {
+        "name": "Magic Recovery Potions",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Magic_Recovery_Potions",
+        "category": "Objects",
+        "slug": "Magic_Recovery_Potions"
+      },
+      {
+        "name": "Mana Brazier",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mana_Brazier",
+        "category": "Objects",
+        "slug": "Mana_Brazier"
+      },
+      {
+        "name": "Mass Destruction Magic Bullet",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mass_Destruction_Magic_Bullet",
+        "category": "Objects",
+        "slug": "Mass_Destruction_Magic_Bullet"
+      },
+      {
+        "name": "Mental Awakening medicine",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mental_Awakening_medicine",
+        "category": "Objects",
+        "slug": "Mental_Awakening_medicine"
+      },
+      {
+        "name": "Midday Tryst",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Midday_Tryst",
+        "category": "Objects",
+        "slug": "Midday_Tryst"
+      },
+      {
+        "name": "Mikazuki Munechika (Replica)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mikazuki_Munechika_(Replica)",
+        "category": "Objects",
+        "slug": "Mikazuki_Munechika_(Replica)"
+      },
+      {
+        "name": "Mjolnir (Replica)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mjolnir_(Replica)",
+        "category": "Objects",
+        "slug": "Mjolnir_(Replica)"
+      },
+      {
+        "name": "Mucus of the Hammer Seahorse",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Mucus_of_the_Hammer_Seahorse",
+        "category": "Objects",
+        "slug": "Mucus_of_the_Hammer_Seahorse"
+      },
+      {
+        "name": "Nimbus Cloud",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Nimbus_Cloud",
+        "category": "Objects",
+        "slug": "Nimbus_Cloud"
+      },
+      {
+        "name": "Old Barbara Branch",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Old_Barbara_Branch",
+        "category": "Objects",
+        "slug": "Old_Barbara_Branch"
+      },
+      {
+        "name": "Old Iron Shield",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Old_Iron_Shield",
+        "category": "Objects",
+        "slug": "Old_Iron_Shield"
+      },
+      {
+        "name": "Pocket Watch",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Pocket_Watch",
+        "category": "Objects",
+        "slug": "Pocket_Watch"
+      },
+      {
+        "name": "Putna Daltun Horn",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Putna_Daltun_Horn",
+        "category": "Objects",
+        "slug": "Putna_Daltun_Horn"
+      },
+      {
+        "name": "Random Item Box",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Random_Item_Box",
+        "category": "Objects",
+        "slug": "Random_Item_Box"
+      },
+      {
+        "name": "Recluse's Cloak",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Recluse%27s_Cloak",
+        "category": "Objects",
+        "slug": "Recluse%27s_Cloak"
+      },
+      {
+        "name": "Relic of the Abyss",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Relic_of_the_Abyss",
+        "category": "Objects",
+        "slug": "Relic_of_the_Abyss"
+      },
+      {
+        "name": "Representative's Flag",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Representative%27s_Flag",
+        "category": "Objects",
+        "slug": "Representative%27s_Flag"
+      },
+      {
+        "name": "Robe of the Great Monk Samyeongdang",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Robe_of_the_Great_Monk_Samyeongdang",
+        "category": "Objects",
+        "slug": "Robe_of_the_Great_Monk_Samyeongdang"
+      },
+      {
+        "name": "Rock King's Gloves",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Rock_King%27s_Gloves",
+        "category": "Objects",
+        "slug": "Rock_King%27s_Gloves"
+      },
+      {
+        "name": "Ruyi Jingu Bang",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Ruyi_Jingu_Bang",
+        "category": "Objects",
+        "slug": "Ruyi_Jingu_Bang"
+      },
+      {
+        "name": "Samyeongdang's Beads",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Samyeongdang%27s_Beads",
+        "category": "Objects",
+        "slug": "Samyeongdang%27s_Beads"
+      },
+      {
+        "name": "Specter's Stone",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Specter%27s_Stone",
+        "category": "Objects",
+        "slug": "Specter%27s_Stone"
+      },
+      {
+        "name": "Splitting the Sky Sword",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Splitting_the_Sky_Sword",
+        "category": "Objects",
+        "slug": "Splitting_the_Sky_Sword"
+      },
+      {
+        "name": "SSSSS-grade Infinite Regressor",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/SSSSS-grade_Infinite_Regressor",
+        "category": "Objects",
+        "slug": "SSSSS-grade_Infinite_Regressor"
+      },
+      {
+        "name": "Stone Hog's Pointed Thorn",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Stone_Hog%27s_Pointed_Thorn",
+        "category": "Objects",
+        "slug": "Stone_Hog%27s_Pointed_Thorn"
+      },
+      {
+        "name": "Story",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story",
+        "category": "Objects",
+        "slug": "Story"
+      },
+      {
+        "name": "Sword of Judgement",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sword_of_Judgement",
+        "category": "Objects",
+        "slug": "Sword_of_Judgement"
+      },
+      {
+        "name": "Totsuka-no-tsurugi",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Totsuka-no-tsurugi",
+        "category": "Objects",
+        "slug": "Totsuka-no-tsurugi"
+      },
+      {
+        "name": "Unbreakable Faith",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Unbreakable_Faith",
+        "category": "Objects",
+        "slug": "Unbreakable_Faith"
+      }
+    ]
+  },
+  "scenarios": {
+    "Main Scenarios": [
+      {
+        "name": "Main Scenario 1",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_1",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_1"
+      },
+      {
+        "name": "Main Scenario 2",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_2",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_2"
+      },
+      {
+        "name": "Main Scenario 3",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_3",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_3"
+      },
+      {
+        "name": "Main Scenario 4",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_4",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_4"
+      },
+      {
+        "name": "Main Scenario 5",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_5",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_5"
+      },
+      {
+        "name": "Main Scenario 6",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_6",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_6"
+      },
+      {
+        "name": "Main Scenario 7",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_7",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_7"
+      },
+      {
+        "name": "Main Scenario 8",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_8",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_8"
+      },
+      {
+        "name": "Main Scenario 9",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_9",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_9"
+      },
+      {
+        "name": "Main Scenario 10",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_10",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_10"
+      },
+      {
+        "name": "Main Scenario 25",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_25",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_25"
+      },
+      {
+        "name": "Main Scenario 45",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_45",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_45"
+      },
+      {
+        "name": "Main Scenario 46",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_46",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_46"
+      },
+      {
+        "name": "Main Scenario 60",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_60",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_60"
+      },
+      {
+        "name": "Main Scenario 80",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_80",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_80"
+      },
+      {
+        "name": "Main Scenario 84",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_84",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_84"
+      },
+      {
+        "name": "Main Scenario 89",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_89",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_89"
+      },
+      {
+        "name": "Main Scenario 20(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_20(Side_Stories)",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_20(Side_Stories)"
+      },
+      {
+        "name": "Main Scenario 7(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_7(Side_Stories)",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_7(Side_Stories)"
+      },
+      {
+        "name": "Main Scenario 70(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_70(Side_Stories)",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_70(Side_Stories)"
+      },
+      {
+        "name": "Main Scenario 8(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_8(Side_Stories)",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_8(Side_Stories)"
+      },
+      {
+        "name": "Main Scenario 94",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_94",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_94"
+      },
+      {
+        "name": "Main Scenario 95",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_95",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_95"
+      },
+      {
+        "name": "Main Scenario 95(Altered 1863rd Round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_95(Altered_1863rd_Round)",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_95(Altered_1863rd_Round)"
+      },
+      {
+        "name": "Main Scenario 98",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_98",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_98"
+      },
+      {
+        "name": "Main Scenario 99",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_99",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario_99"
+      },
+      {
+        "name": "Main Scenario: Context of The Constellations",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario:_Context_of_The_Constellations",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario:_Context_of_The_Constellations"
+      },
+      {
+        "name": "Main Scenario: Fear Realm Expedition(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario:_Fear_Realm_Expedition(Side_Stories)",
+        "category": "Main Scenarios",
+        "slug": "Main_Scenario:_Fear_Realm_Expedition(Side_Stories)"
+      }
+    ],
+    "Sub Scenarios": [
+      {
+        "name": "Sub Scenario (Secretive Plotter): ???",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario_(Secretive_Plotter):_%3F%3F%3F",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario_(Secretive_Plotter):_%3F%3F%3F"
+      },
+      {
+        "name": "Sub Scenario: Escape",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Escape",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Escape"
+      },
+      {
+        "name": "Sub Scenario: Food Acquisition",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Food_Acquisition",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Food_Acquisition"
+      },
+      {
+        "name": "Sub Scenario: Phantom Prison",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Phantom_Prison",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Phantom_Prison"
+      },
+      {
+        "name": "Sub Scenario: Elect a Representative",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Elect_a_Representative",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Elect_a_Representative"
+      },
+      {
+        "name": "Sub Scenario: Forced Succession",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Forced_Succession",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Forced_Succession"
+      },
+      {
+        "name": "Sub Scenario: Survival Activities",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Survival_Activities",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Survival_Activities"
+      },
+      {
+        "name": "Sub Scenario: Disaster Prevention",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Disaster_Prevention",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Disaster_Prevention"
+      },
+      {
+        "name": "Sub Scenario: SSS-grade Hunt",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_SSS-grade_Hunt",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_SSS-grade_Hunt"
+      },
+      {
+        "name": "Sub Scenario: Story Repair",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Story_Repair",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Story_Repair"
+      },
+      {
+        "name": "Sub Scenario: End of the Regressor",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_End_of_the_Regressor",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_End_of_the_Regressor"
+      },
+      {
+        "name": "Sub Scenario: Seoul Revolution",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Seoul_Revolution",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Seoul_Revolution"
+      },
+      {
+        "name": "Sub Scenario: Genre Selection",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Genre_Selection",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Genre_Selection"
+      },
+      {
+        "name": "Sub Scenario(???): Christian Qualifications",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario(%3F%3F%3F):_Christian_Qualifications",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario(%3F%3F%3F):_Christian_Qualifications"
+      },
+      {
+        "name": "Sub Scenario: Beast Hunting(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Beast_Hunting(Side_Stories)",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Beast_Hunting(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Bracelet Expedition",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Bracelet_Expedition",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Bracelet_Expedition"
+      },
+      {
+        "name": "Sub Scenario: Chinese Zodiac Race(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Chinese_Zodiac_Race(Side_Stories)",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Chinese_Zodiac_Race(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Defeating Fear(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Defeating_Fear(Side_Stories)",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Defeating_Fear(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Departure of the Cinema Trip",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Departure_of_the_Cinema_Trip",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Departure_of_the_Cinema_Trip"
+      },
+      {
+        "name": "Sub Scenario: Familiar Sky(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Familiar_Sky(Side_Stories)",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Familiar_Sky(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Founder of the Absolute Throne",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Founder_of_the_Absolute_Throne",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Founder_of_the_Absolute_Throne"
+      },
+      {
+        "name": "Sub Scenario: Monster Invasion",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Monster_Invasion",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Monster_Invasion"
+      },
+      {
+        "name": "Sub Scenario: Orient Express Wagon(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Orient_Express_Wagon(Side_Stories)",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Orient_Express_Wagon(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Skirmish",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Skirmish",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Skirmish"
+      },
+      {
+        "name": "Sub Scenario: The Fox and the Crane(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_The_Fox_and_the_Crane(Side_Stories)",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_The_Fox_and_the_Crane(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: The Three Little Pigs(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_The_Three_Little_Pigs(Side_Stories)",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_The_Three_Little_Pigs(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Uninvited Guest(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Uninvited_Guest(Side_Stories)",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Uninvited_Guest(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Workers's Off-day",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Workers%27s_Off-day",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Scenario:_Workers%27s_Off-day"
+      },
+      {
+        "name": "Sub Sce■■io: Capture the Squid",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Sce%E2%96%A0%E2%96%A0io:_Capture_the_Squid",
+        "category": "Sub Scenarios",
+        "slug": "Sub_Sce%E2%96%A0%E2%96%A0io:_Capture_the_Squid"
+      }
+    ],
+    "All": [
+      {
+        "name": "Bounty Scenario: Remove the Interference",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bounty_Scenario:_Remove_the_Interference",
+        "category": "All Scenarios",
+        "slug": "Bounty_Scenario:_Remove_the_Interference"
+      },
+      {
+        "name": "Bounty Scenario: Assassination Commission",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bounty_Scenario:_Assassination_Commission",
+        "category": "All Scenarios",
+        "slug": "Bounty_Scenario:_Assassination_Commission"
+      },
+      {
+        "name": "Bounty Scenario: Those who seek death shall live. Those who seek life will die",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bounty_Scenario:_Those_who_seek_death_shall_live._Those_who_seek_life_will_die",
+        "category": "All Scenarios",
+        "slug": "Bounty_Scenario:_Those_who_seek_death_shall_live._Those_who_seek_life_will_die"
+      },
+      {
+        "name": "Bounty Scenario: Unification of the Three Kingdoms",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bounty_Scenario:_Unification_of_the_Three_Kingdoms",
+        "category": "All Scenarios",
+        "slug": "Bounty_Scenario:_Unification_of_the_Three_Kingdoms"
+      },
+      {
+        "name": "Bounty Scenario: Overcoming Trauma",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bounty_Scenario:_Overcoming_Trauma",
+        "category": "All Scenarios",
+        "slug": "Bounty_Scenario:_Overcoming_Trauma"
+      },
+      {
+        "name": "Bounty Scenario: Punishment",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bounty_Scenario:_Punishment",
+        "category": "All Scenarios",
+        "slug": "Bounty_Scenario:_Punishment"
+      },
+      {
+        "name": "Bounty Scenario: Fight",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bounty_Scenario:_Fight",
+        "category": "All Scenarios",
+        "slug": "Bounty_Scenario:_Fight"
+      },
+      {
+        "name": "Bounty Scenario: Precious Hair",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Bounty_Scenario:_Precious_Hair",
+        "category": "All Scenarios",
+        "slug": "Bounty_Scenario:_Precious_Hair"
+      },
+      {
+        "name": "Hidden Scenario: Commander Slayer",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Commander_Slayer",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Commander_Slayer"
+      },
+      {
+        "name": "Hidden Scenario: Theatre Dungeon",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Theatre_Dungeon",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Theatre_Dungeon"
+      },
+      {
+        "name": "Hidden Scenario: King's Road",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_King%27s_Road",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_King%27s_Road"
+      },
+      {
+        "name": "Hidden Scenario: United You Die, Scattered You Die",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_United_You_Die,_Scattered_You_Die",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_United_You_Die,_Scattered_You_Die"
+      },
+      {
+        "name": "Hidden Scenario: Artifact Trials",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Artifact_Trials",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Artifact_Trials"
+      },
+      {
+        "name": "Hidden Scenario: Scenic Walk",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Scenic_Walk",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Scenic_Walk"
+      },
+      {
+        "name": "Hidden Scenario: Snake Hunt",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Snake_Hunt",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Snake_Hunt"
+      },
+      {
+        "name": "Hidden Scenario: Constellation Banquet",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Constellation_Banquet",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Constellation_Banquet"
+      },
+      {
+        "name": "Hidden Scenario: Fake Revolutionary",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Fake_Revolutionary",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Fake_Revolutionary"
+      },
+      {
+        "name": "Hidden Scenario: Kim Dokja Proof of Identity",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Kim_Dokja_Proof_of_Identity",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Kim_Dokja_Proof_of_Identity"
+      },
+      {
+        "name": "Hidden Scenario: A Single Story",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_A_Single_Story",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_A_Single_Story"
+      },
+      {
+        "name": "Hidden Scenario: Survival Game",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Survival_Game",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Survival_Game"
+      },
+      {
+        "name": "Hidden Scenario: Snatching Modifiers",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Snatching_Modifiers",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Snatching_Modifiers"
+      },
+      {
+        "name": "Hidden Scenario: Verifying Agreement",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Verifying_Agreement",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Verifying_Agreement"
+      },
+      {
+        "name": "Hidden Scenario: I lost a shell by mistake",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_I_lost_a_shell_by_mistake",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_I_lost_a_shell_by_mistake"
+      },
+      {
+        "name": "Hidden Scenario: Escape the Demon World",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Escape_the_Demon_World",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Escape_the_Demon_World"
+      },
+      {
+        "name": "Hidden Scenario: Great Apocalypse",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Great_Apocalypse",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Great_Apocalypse"
+      },
+      {
+        "name": "Hidden Scenario: Wanderer",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_Wanderer",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_Wanderer"
+      },
+      {
+        "name": "Hidden Scenario: World Adaptation",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Hidden_Scenario:_World_Adaptation",
+        "category": "All Scenarios",
+        "slug": "Hidden_Scenario:_World_Adaptation"
+      },
+      {
+        "name": "Main Scenario 1",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_1",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_1"
+      },
+      {
+        "name": "Main Scenario 2",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_2",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_2"
+      },
+      {
+        "name": "Main Scenario 3",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_3",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_3"
+      },
+      {
+        "name": "Main Scenario 4",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_4",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_4"
+      },
+      {
+        "name": "Main Scenario 5",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_5",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_5"
+      },
+      {
+        "name": "Main Scenario 6",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_6",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_6"
+      },
+      {
+        "name": "Main Scenario 7",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_7",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_7"
+      },
+      {
+        "name": "Main Scenario 8",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_8",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_8"
+      },
+      {
+        "name": "Main Scenario 9",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_9",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_9"
+      },
+      {
+        "name": "Main Scenario 10",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_10",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_10"
+      },
+      {
+        "name": "Main Scenario 25",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_25",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_25"
+      },
+      {
+        "name": "Main Scenario 45",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_45",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_45"
+      },
+      {
+        "name": "Main Scenario 46",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_46",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_46"
+      },
+      {
+        "name": "Main Scenario 60",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_60",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_60"
+      },
+      {
+        "name": "Main Scenario 80",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_80",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_80"
+      },
+      {
+        "name": "Main Scenario 84",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_84",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_84"
+      },
+      {
+        "name": "Main Scenario 89",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_89",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_89"
+      },
+      {
+        "name": "Main Scenario 20(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_20(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_20(Side_Stories)"
+      },
+      {
+        "name": "Main Scenario 7(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_7(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_7(Side_Stories)"
+      },
+      {
+        "name": "Main Scenario 70(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_70(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_70(Side_Stories)"
+      },
+      {
+        "name": "Main Scenario 8(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_8(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_8(Side_Stories)"
+      },
+      {
+        "name": "Main Scenario 94",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_94",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_94"
+      },
+      {
+        "name": "Main Scenario 95",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_95",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_95"
+      },
+      {
+        "name": "Main Scenario 95(Altered 1863rd Round)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_95(Altered_1863rd_Round)",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_95(Altered_1863rd_Round)"
+      },
+      {
+        "name": "Main Scenario 98",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_98",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_98"
+      },
+      {
+        "name": "Main Scenario 99",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario_99",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario_99"
+      },
+      {
+        "name": "Main Scenario: Context of The Constellations",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario:_Context_of_The_Constellations",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario:_Context_of_The_Constellations"
+      },
+      {
+        "name": "Main Scenario: Fear Realm Expedition(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Main_Scenario:_Fear_Realm_Expedition(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Main_Scenario:_Fear_Realm_Expedition(Side_Stories)"
+      },
+      {
+        "name": "24th Revolutionary Game",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/24th_Revolutionary_Game",
+        "category": "All Scenarios",
+        "slug": "24th_Revolutionary_Game"
+      },
+      {
+        "name": "Scenario",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Scenario",
+        "category": "All Scenarios",
+        "slug": "Scenario"
+      },
+      {
+        "name": "Sub Scenario (Secretive Plotter): ???",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario_(Secretive_Plotter):_%3F%3F%3F",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario_(Secretive_Plotter):_%3F%3F%3F"
+      },
+      {
+        "name": "Sub Scenario: Escape",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Escape",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Escape"
+      },
+      {
+        "name": "Sub Scenario: Food Acquisition",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Food_Acquisition",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Food_Acquisition"
+      },
+      {
+        "name": "Sub Scenario: Phantom Prison",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Phantom_Prison",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Phantom_Prison"
+      },
+      {
+        "name": "Sub Scenario: Elect a Representative",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Elect_a_Representative",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Elect_a_Representative"
+      },
+      {
+        "name": "Sub Scenario: Forced Succession",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Forced_Succession",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Forced_Succession"
+      },
+      {
+        "name": "Sub Scenario: Survival Activities",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Survival_Activities",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Survival_Activities"
+      },
+      {
+        "name": "Sub Scenario: Disaster Prevention",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Disaster_Prevention",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Disaster_Prevention"
+      },
+      {
+        "name": "Sub Scenario: SSS-grade Hunt",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_SSS-grade_Hunt",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_SSS-grade_Hunt"
+      },
+      {
+        "name": "Sub Scenario: Story Repair",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Story_Repair",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Story_Repair"
+      },
+      {
+        "name": "Sub Scenario: End of the Regressor",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_End_of_the_Regressor",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_End_of_the_Regressor"
+      },
+      {
+        "name": "Sub Scenario: Seoul Revolution",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Seoul_Revolution",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Seoul_Revolution"
+      },
+      {
+        "name": "Sub Scenario: Genre Selection",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Genre_Selection",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Genre_Selection"
+      },
+      {
+        "name": "Sub Scenario(???): Christian Qualifications",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario(%3F%3F%3F):_Christian_Qualifications",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario(%3F%3F%3F):_Christian_Qualifications"
+      },
+      {
+        "name": "Sub Scenario: Beast Hunting(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Beast_Hunting(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Beast_Hunting(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Bracelet Expedition",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Bracelet_Expedition",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Bracelet_Expedition"
+      },
+      {
+        "name": "Sub Scenario: Chinese Zodiac Race(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Chinese_Zodiac_Race(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Chinese_Zodiac_Race(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Defeating Fear(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Defeating_Fear(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Defeating_Fear(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Departure of the Cinema Trip",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Departure_of_the_Cinema_Trip",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Departure_of_the_Cinema_Trip"
+      },
+      {
+        "name": "Sub Scenario: Familiar Sky(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Familiar_Sky(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Familiar_Sky(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Founder of the Absolute Throne",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Founder_of_the_Absolute_Throne",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Founder_of_the_Absolute_Throne"
+      },
+      {
+        "name": "Sub Scenario: Monster Invasion",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Monster_Invasion",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Monster_Invasion"
+      },
+      {
+        "name": "Sub Scenario: Orient Express Wagon(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Orient_Express_Wagon(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Orient_Express_Wagon(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Skirmish",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Skirmish",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Skirmish"
+      },
+      {
+        "name": "Sub Scenario: The Fox and the Crane(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_The_Fox_and_the_Crane(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_The_Fox_and_the_Crane(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: The Three Little Pigs(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_The_Three_Little_Pigs(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_The_Three_Little_Pigs(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Uninvited Guest(Side Stories)",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Uninvited_Guest(Side_Stories)",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Uninvited_Guest(Side_Stories)"
+      },
+      {
+        "name": "Sub Scenario: Workers's Off-day",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Scenario:_Workers%27s_Off-day",
+        "category": "All Scenarios",
+        "slug": "Sub_Scenario:_Workers%27s_Off-day"
+      },
+      {
+        "name": "Sub Sce■■io: Capture the Squid",
+        "url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Sub_Sce%E2%96%A0%E2%96%A0io:_Capture_the_Squid",
+        "category": "All Scenarios",
+        "slug": "Sub_Sce%E2%96%A0%E2%96%A0io:_Capture_the_Squid"
+      }
+    ]
+  }
+}
